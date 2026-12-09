@@ -1,0 +1,10 @@
+Chrome/157.0.8103.81
+320 px: seven pages, images, fonts, no horizontal overflow, 18 accordions
+375 px: seven pages, images, fonts, no horizontal overflow, 18 accordions
+430 px: seven pages, images, fonts, no horizontal overflow, 18 accordions
+768 px: seven pages, images, fonts, no horizontal overflow, 18 accordions
+1024 px: seven pages, images, fonts, no horizontal overflow, 18 accordions
+1440 px: seven pages, images, fonts, no horizontal overflow, 18 accordions
+.reel-one: play button, portrait playback, controls and pause passed
+.reel-two: play button, portrait playback, controls and pause passed
+Navigation, keyboard, reduced motion and email validation passed. No JavaScript exceptions.
