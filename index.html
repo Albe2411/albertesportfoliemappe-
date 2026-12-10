@@ -10,28 +10,96 @@
   <meta property="og:title" content="Alberte Bak Scheel · Portfolio">
   <meta property="og:description" content="Alberte Bak Scheel læser til multimediedesigner på Zealand og arbejder med visuelt design, billeder og video.">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 </head>
 <body>
   <a class="skip-link" href="#indhold">Gå til indhold</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="wordmark wordmark-home" href="index.html">UX UI Designer</a>
+      <a class="wordmark wordmark-home" href="#forside">UX UI Designer</a>
       <nav aria-label="Hovedmenu">
-        <a href="projekter.html">Projekter</a>
-        <a href="om-mig.html">Om mig</a>
-        <a href="kontakt.html">Kontakt</a>
+        <a href="#projekter">Projekter</a>
+        <a href="#om-mig">Om mig</a>
+        <a href="#kontakt">Kontakt</a>
       </nav>
     </div>
   </header>
 
-  <main class="hero composition" id="indhold">
-    <h1>Alberte Bak <em>Scheel</em></h1>
-    <p class="hero-label">Portfolio</p>
-    <a class="hero-cta" href="projekter.html">
-      Åbn mine projekter
-      <span class="arrow" aria-hidden="true">→</span>
-    </a>
-    <div class="portrait hero-portrait"><img class="portrait-image" src="assets/images/figma/forside-b5ab7.png" alt="Portræt af Alberte Scheel"></div>
+  <main id="indhold" tabindex="-1">
+    <section class="hero composition" id="forside" aria-labelledby="forside-titel" tabindex="-1">
+      <h1 id="forside-titel">Alberte Bak <em>Scheel</em></h1>
+      <p class="hero-label">Portfolio</p>
+      <p class="hero-intro">Multimediedesignerstuderende med fokus på visuelt design, billeder og video.</p>
+      <a class="hero-cta" href="#projekter">
+        Åbn mine projekter
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <div class="portrait hero-portrait"><img class="portrait-image" src="assets/images/web/forside-b5ab7.webp" width="850" height="1850" srcset="assets/images/web/forside-b5ab7-480.webp 480w, assets/images/web/forside-b5ab7.webp 850w" sizes="(max-width: 700px) 80vw, (max-width: 1000px) 490px, (max-width: 1440px) 51vw, 730px" fetchpriority="high" alt="Portræt af Alberte Scheel"></div>
+    </section>
+    <section class="overview composition" id="projekter" aria-labelledby="projekter-titel" tabindex="-1">
+      <h2 class="eyebrow" id="projekter-titel">Projektoversigt</h2>
+      <div class="project-folder">
+        <span class="paperclip" aria-hidden="true"></span>
+        <ol class="project-list">
+          <li>
+            <a class="project-link" href="projekter/segalls.html">
+              <img class="thumbnail" src="assets/images/web/oversigt-373cf.webp" srcset="assets/images/web/oversigt-373cf-640.webp 640w, assets/images/web/oversigt-373cf.webp 1500w" sizes="(max-width: 700px) 77vw, (max-width: 1440px) 31vw, 446px" width="1500" height="518" loading="lazy" decoding="async" alt="">
+              <span class="project-text">
+                <span class="project-number">01</span>
+                <span class="project-name">Café Segall’s</span>
+                <span>Content Creation · Reels · SoMe</span>
+              </span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="project-link" href="projekter/veelabody.html">
+              <img class="thumbnail" src="assets/images/web/oversigt-0c942.webp" srcset="assets/images/web/oversigt-0c942-640.webp 640w, assets/images/web/oversigt-0c942.webp 1500w" sizes="(max-width: 700px) 77vw, (max-width: 1440px) 31vw, 446px" width="1500" height="536" loading="lazy" decoding="async" alt="">
+              <span class="project-text">
+                <span class="project-number">02</span>
+                <span class="project-name">VeelaBody</span>
+                <span>Branding · Webshopdesign · Visuel identitet</span>
+              </span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="project-link" href="projekter/dermatch.html">
+              <img class="thumbnail" src="assets/images/web/oversigt-85bc8.webp" srcset="assets/images/web/oversigt-85bc8-640.webp 640w, assets/images/web/oversigt-85bc8.webp 1500w" sizes="(max-width: 700px) 77vw, (max-width: 1440px) 31vw, 446px" width="1500" height="518" loading="lazy" decoding="async" alt="">
+              <span class="project-text">
+                <span class="project-number">03</span>
+                <span class="project-name">Dermatch</span>
+                <span>UX/UI · Figma · Webudvikling</span>
+              </span>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <section class="about composition" id="om-mig" aria-labelledby="om-mig-titel" tabindex="-1">
+      <div class="about-text">
+        <h2 class="eyebrow" id="om-mig-titel">Om mig</h2>
+        <p>Jeg hedder Alberte og studerer multimediedesign på Zealand. Jeg elsker at arbejde visuelt med design, billeder og video. Jeg kan lide at lege med idéer og prøve forskellige udtryk af, indtil tingene hænger sammen.</p>
+        <p>Jeg er ikke bleg for selv at tage kameraet i hånden eller stille mig foran det. Jeg elsker at filme og klippe små øjeblikke sammen til en fortælling med stemning og personlighed. Lige nu eksperimenterer jeg blandt andet med det på TikTok.</p>
+        <p>Som person er jeg social, positiv og fuld af gåpåmod. Jeg trives med at skabe noget sammen med andre og bidrager gerne med både idéer og energi.</p>
+      </div>
+      <div class="portrait about-portrait"><img class="portrait-image" src="assets/images/web/forside-b5ab7.webp" width="850" height="1850" srcset="assets/images/web/forside-b5ab7-480.webp 480w, assets/images/web/forside-b5ab7.webp 850w" sizes="(max-width: 700px) 80vw, (max-width: 1000px) 490px, (max-width: 1440px) 51vw, 730px" loading="lazy" decoding="async" alt=""></div>
+    </section>
+    <section class="contact composition" id="kontakt" aria-labelledby="kontakt-titel" tabindex="-1">
+      <form class="contact-card" action="mailto:Alberte@scheel.dk" aria-labelledby="kontakt-titel">
+        <h2 id="kontakt-titel">Kontakt mig</h2>
+        <p>Indtast din e-mail for at åbne en kladde i dit mailprogram. Her kan du skrive din besked.</p>
+        <div class="contact-field">
+          <label for="email">Din e-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <button type="submit">Åbn mailkladde</button>
+      </form>
+      <p class="contact-alternative"><a href="mailto:Alberte@scheel.dk">Alberte@scheel.dk</a></p>
+      <img class="contact-social" src="assets/images/web/kontakt-4ce78.webp" width="90" height="90" alt="">
+    </section>
   </main>
 </body>
 </html>

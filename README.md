@@ -14,15 +14,17 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 | Fil eller mappe | Indhold |
 | --- | --- |
-| `index.html` | Forside med portræt og link til projekter |
-| `projekter.html` | Projektmappe og tre links til cases |
+| `index.html` | Scrollende hovedside med forside, projektmappe, Om mig og Kontakt |
+| `projekter.html`, `om-mig.html` og `kontakt.html` | Tidligere adresser der fører til de tilsvarende sektioner |
 | `projekter/` | Café Segall’s, VeelaBody og Dermatch med seks fold-ud-felter hver |
-| `om-mig.html` og `kontakt.html` | Portræt, baggrund og kontaktformular |
 | `css/style.css` | Farver, typografi, layout og responsive regler |
-| `js/main.js` | Afspilningsknapper og klargøring af e-mail |
+| `js/script.js` | Afspilningsknapper og klargøring af e-mail |
+| `assets/icons/` | Favicon |
 | `assets/images/figma/` | Eksporterede Figma-lag og videoforhåndsbilleder |
+| `assets/images/web/` | WebP-versioner af de billeder der vises på websitet |
 | `assets/video/` og `assets/fonts/` | Lokale videofiler og webfonte |
-| `test-results/` | Chrome-screenshots og testresultater |
+| `designanalyse.md` og `ai-dokumentation.md` | Figma-referencer, designvalg og brug af AI |
+| `test-results/` | Før- og efterbilleder, browserkontroller og testrapporter |
 
 ## Vedligeholdelse
 
@@ -32,6 +34,12 @@ Kontaktformularen validerer e-mailfeltet og åbner en kladde til Alberte@scheel.
 
 De to videolag i Segall’s-casen refererer til originalerne `Aflevering SoMe.mov` og `Video fra sebs cafe.MOV`. SHA-1 for hver kildefil blev matchet med videoens hash i Figma. De lokale MP4-filer er webversioner af disse to videoer.
 
-Det eksisterende Segall’s-projektlink `https://segals.birdie.dk` blev bevaret efter den tidligere godkendelse. Domænet kunne ikke slås op under testen. Dermatch-linket i Figma, `https://dermatch.berdi.dk/`, gav fejl på HTTPS-certifikatet. VeelaBody-framen angiver ingen verificeret projektadresse.
+Den tidligere Segall’s-projektadresse `https://segals.birdie.dk` kunne fortsat ikke slås op. Casen viser de eksisterende webmockups. Tilføj et link fra casen, hvis projektet får en ny fungerende adresse. Dermatch-linket i Figma, `https://dermatch.berdi.dk/`, gav fejl på HTTPS-certifikatet. VeelaBody-framen angiver ingen verificeret projektadresse.
 
-Se [designdokumentationen](designdokumentation.md) for valg, designværdier og animationer.
+## Publicering
+
+Det endelige offentlige domæne er endnu ukendt. Når adressen er klar, kan de fire indholdssider få deres egne absolutte canonical-adresser og komme med i `sitemap.xml`. De tidligere adresser er markeret med `noindex` og kan viderestilles på serveren, hvis webhotellet understøtter det.
+
+Kør Lighthouse fra Chrome DevTools mod hver af de fire offentlige sider i mobil- og desktoptilstand. Offentlige URL-tjenester som PageSpeed Insights kan også måle den publicerede side. Gentest kontaktflowet i et mailprogram og videofilerne fra webhotellet.
+
+Se [designanalysen](designanalyse.md) for valg, designværdier og animationer.
