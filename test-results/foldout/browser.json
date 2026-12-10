@@ -1,0 +1,237 @@
+{
+  "chrome": "Chrome/157.0.8103.81",
+  "pages": {
+    "index.html": {
+      "widths": [
+        320,
+        375,
+        430,
+        768,
+        1024,
+        1440
+      ],
+      "axe": {
+        "375": {
+          "passed": 39,
+          "violations": [],
+          "manualReview": [
+            "color-contrast"
+          ]
+        },
+        "1440": {
+          "passed": 39,
+          "violations": [],
+          "manualReview": [
+            "color-contrast"
+          ]
+        }
+      }
+    },
+    "projekter/segalls.html": {
+      "widths": [
+        320,
+        375,
+        430,
+        768,
+        1024,
+        1440
+      ],
+      "axe": {
+        "375": {
+          "passed": 34,
+          "violations": [],
+          "manualReview": [
+            "video-caption"
+          ]
+        },
+        "1440": {
+          "passed": 34,
+          "violations": [],
+          "manualReview": [
+            "video-caption"
+          ]
+        }
+      }
+    },
+    "projekter/veelabody.html": {
+      "widths": [
+        320,
+        375,
+        430,
+        768,
+        1024,
+        1440
+      ],
+      "axe": {
+        "375": {
+          "passed": 31,
+          "violations": [],
+          "manualReview": []
+        },
+        "1440": {
+          "passed": 31,
+          "violations": [],
+          "manualReview": []
+        }
+      }
+    },
+    "projekter/dermatch.html": {
+      "widths": [
+        320,
+        375,
+        430,
+        768,
+        1024,
+        1440
+      ],
+      "axe": {
+        "375": {
+          "passed": 31,
+          "violations": [],
+          "manualReview": []
+        },
+        "1440": {
+          "passed": 31,
+          "violations": [],
+          "manualReview": []
+        }
+      }
+    }
+  },
+  "redirects": {
+    "projekter.html": "index.html#projekter",
+    "om-mig.html": "index.html#om-mig",
+    "kontakt.html": "index.html#kontakt"
+  },
+  "zoom": {
+    "index.html": [
+      720
+    ],
+    "projekter/segalls.html": [
+      720
+    ],
+    "projekter/veelabody.html": [
+      720
+    ],
+    "projekter/dermatch.html": [
+      720
+    ]
+  },
+  "videos": [
+    ".reel-one",
+    ".reel-two"
+  ],
+  "links": [
+    "http://127.0.0.1:8765/index.html#indhold",
+    "http://127.0.0.1:8765/index.html#forside",
+    "http://127.0.0.1:8765/index.html#projekter",
+    "http://127.0.0.1:8765/index.html#om-mig",
+    "http://127.0.0.1:8765/index.html#kontakt",
+    "http://127.0.0.1:8765/projekter/segalls.html",
+    "http://127.0.0.1:8765/projekter/veelabody.html",
+    "http://127.0.0.1:8765/projekter/dermatch.html",
+    "http://127.0.0.1:8765/projekter/segalls.html#indhold",
+    "http://127.0.0.1:8765/index.html",
+    "http://127.0.0.1:8765/assets/video/segalls-aflevering-some.mp4",
+    "http://127.0.0.1:8765/assets/video/segalls-cafe.mp4",
+    "http://127.0.0.1:8765/projekter/veelabody.html#indhold",
+    "http://127.0.0.1:8765/projekter/dermatch.html#indhold"
+  ],
+  "consoleErrors": [],
+  "exceptions": [],
+  "longText": {
+    "projekter/segalls.html": {
+      "320": {
+        "height": 1770,
+        "mediaShift": 1770
+      },
+      "375": {
+        "height": 1563,
+        "mediaShift": 1563
+      },
+      "430": {
+        "height": 1402,
+        "mediaShift": 1402
+      },
+      "720": {
+        "height": 2345,
+        "mediaShift": 0
+      },
+      "768": {
+        "height": 2276,
+        "mediaShift": 0
+      },
+      "1024": {
+        "height": 1563,
+        "mediaShift": 0
+      },
+      "1440": {
+        "height": 1011,
+        "mediaShift": 0
+      }
+    },
+    "projekter/veelabody.html": {
+      "320": {
+        "height": 1770,
+        "mediaShift": 1770
+      },
+      "375": {
+        "height": 1563,
+        "mediaShift": 1563
+      },
+      "430": {
+        "height": 1402,
+        "mediaShift": 1402
+      },
+      "720": {
+        "height": 2345,
+        "mediaShift": 0
+      },
+      "768": {
+        "height": 2276,
+        "mediaShift": 0
+      },
+      "1024": {
+        "height": 1563,
+        "mediaShift": 0
+      },
+      "1440": {
+        "height": 1011,
+        "mediaShift": 0
+      }
+    },
+    "projekter/dermatch.html": {
+      "320": {
+        "height": 1770,
+        "mediaShift": 1770
+      },
+      "375": {
+        "height": 1563,
+        "mediaShift": 1563
+      },
+      "430": {
+        "height": 1402,
+        "mediaShift": 1402
+      },
+      "720": {
+        "height": 2345,
+        "mediaShift": 0
+      },
+      "768": {
+        "height": 2276,
+        "mediaShift": 0
+      },
+      "1024": {
+        "height": 1563,
+        "mediaShift": 0
+      },
+      "1440": {
+        "height": 1011,
+        "mediaShift": 0
+      }
+    }
+  },
+  "mobilePortrait": "forside-b5ab7-480.webp",
+  "animations": "Native open and close transitions completed on all three case pages.",
+  "interactions": "Native anchors with JavaScript disabled, keyboard focus and disclosures, simulated touch, both videos, form validation, reduced motion."
+}

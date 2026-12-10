@@ -1,0 +1,31 @@
+Chrome/157.0.8103.81
+projekter/segalls.html 1440 {
+  closed: [ 182, 182, 753, 736 ],
+  open: [ 182, 182, 1810, 1793 ],
+  fieldsOpen: 2
+}
+projekter/veelabody.html 1440 {
+  closed: [ 182, 182, 773, 699, 699 ],
+  open: [ 182, 182, 2014, 1940, 1940 ],
+  fieldsOpen: 2
+}
+projekter/dermatch.html 1440 {
+  closed: [ 182, 182, 784, 732 ],
+  open: [ 182, 182, 1841, 1789 ],
+  fieldsOpen: 2
+}
+projekter/segalls.html 375 {
+  closed: [ 684, 684, 1007, 1166 ],
+  open: [ 2063, 2063, 2386, 2545 ],
+  fieldsOpen: 2
+}
+projekter/veelabody.html 375 {
+  closed: [ 609, 609, 924, 924, 1074 ],
+  open: [ 1988, 1988, 2303, 2303, 2453 ],
+  fieldsOpen: 2
+}
+projekter/dermatch.html 375 {
+  closed: [ 684, 684, 942, 1118 ],
+  open: [ 2063, 2063, 2321, 2497 ],
+  fieldsOpen: 2
+}

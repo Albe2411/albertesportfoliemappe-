@@ -1,0 +1,6 @@
+Chrome/157.0.8103.81
+Chrome Page Zoom [ '2', '200%' ]
+index.html { width: 720, scrollWidth: 720, zoom: 2 }
+projekter/segalls.html { width: 720, scrollWidth: 720, zoom: 2 }
+projekter/veelabody.html { width: 720, scrollWidth: 720, zoom: 2 }
+projekter/dermatch.html { width: 720, scrollWidth: 720, zoom: 2 }

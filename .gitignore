@@ -1,7 +1,12 @@
+# PhpStorm og lokale macOS-filer
 .idea/
 .DS_Store
-*.swp
+._*
 
+# Lokale værktøjer, cache og midlertidige filer
+node_modules/
+.cache/
+*.swp
+*.swo
 *.tmp
 *.log
-.cache/

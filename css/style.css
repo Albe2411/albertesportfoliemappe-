@@ -147,7 +147,35 @@ nav { display: flex; gap: clamp(16px, 4vw, 58px); font-size: 17px; letter-spacin
 
 /* Projektmappens to originale lag og projektrækker */
 .overview { padding: clamp(32px, 3.61vw, 52px) 0 64px; }
-.overview, .about, .contact { border-top: 1px solid var(--line); }
+/* Sektionslinjer inden for hovedsidens indholdsmargener */
+.portfolio-main { --section-gutter: min(6.8vw, 98px); }
+.portfolio-main > section { position: relative; }
+.overview, .about, .contact { border-top: 1px solid transparent; }
+
+.portfolio-main > section::after {
+  content: "";
+  position: absolute;
+  inset-inline: var(--section-gutter);
+  bottom: 0;
+  height: 1px;
+  background: var(--brown);
+  pointer-events: none;
+}
+
+/* Bevar synligt fokus ved ankerlinks uden en ramme om hele sektionen. */
+.portfolio-main:focus-visible,
+.portfolio-main > section:focus-visible { outline: none; }
+
+.portfolio-main:focus-visible > .hero h1,
+.portfolio-main > section:focus-visible :is(h1, h2) {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .15em;
+}
+
+@media (max-width: 700px) {
+  .portfolio-main { --section-gutter: 20px; }
+}
 .overview h2 { text-align: center; }
 .project-folder {
   position: relative;
@@ -209,8 +237,6 @@ nav { display: flex; gap: clamp(16px, 4vw, 58px); font-size: 17px; letter-spacin
 .case-text .eyebrow { text-transform: uppercase; }
 .case-text h1 { margin: 26px 0 22px; height: 85px; }
 .case-logo { width: 100%; height: 100%; object-fit: cover; }
-.case-intro { margin: 0 0 10px 12px; }
-.case-note { margin: 0 0 12px 12px; color: var(--muted); font-size: .875rem; }
 .case-segalls h1 { width: min(100%, 223px); }
 .case-veelabody h1 { width: min(100%, 310px); }
 .case-dermatch h1 { width: min(100%, 334px); }
@@ -239,7 +265,7 @@ nav { display: flex; gap: clamp(16px, 4vw, 58px); font-size: 17px; letter-spacin
 .skin-photo-one, .skin-photo-two { aspect-ratio: 293 / 427; }
 .skin-product { aspect-ratio: 325 / 320; }
 .skin-web { grid-column: 1 / -1; aspect-ratio: 610 / 324; }
-.back-link { display: inline-flex; min-height: 44px; align-items: center; margin-top: 28px; text-underline-offset: .2em; }
+.back-link, .case-link { display: inline-flex; min-height: 44px; align-items: center; margin-top: 28px; text-underline-offset: .2em; }
 
 @media (min-width: 701px) {
   .case-gallery { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: center; }
