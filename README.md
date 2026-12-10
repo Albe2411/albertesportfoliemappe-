@@ -28,7 +28,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ## Vedligeholdelse
 
-Ret caseteksten i de enkelte `details`-elementer. Figma bruger samme VeelaBody-tekst i alle tre cases, og de viste fold-ud-tekster følger det udgangspunkt. Projektkortene følger den godkendte rækkefølge Café Segall’s, VeelaBody og Dermatch.
+Ret caseteksten i de enkelte `details`-elementer. Hver case har sine egne tekster. Rollen i den anden Segall’s-video er endnu ikke beskrevet. VeelaBody-casen har ingen testresultater, og Dermatch-casen beskriver brugertest som næste skridt. Projektkortene følger den godkendte rækkefølge Café Segall’s, VeelaBody og Dermatch.
 
 Kontaktformularen validerer e-mailfeltet og åbner en kladde til Alberte@scheel.dk i brugerens mailprogram. Direkte e-maillink fungerer også. Websitet sender ingen besked selv.
 
