@@ -14,15 +14,3 @@ for (const phone of document.querySelectorAll('.phone')) {
     });
   });
 }
-
-const contactForm = document.querySelector('.contact-card');
-
-if (contactForm) {
-  contactForm.addEventListener('submit', (event) => {
-    event.preventDefault();
-    const email = new FormData(contactForm).get('email');
-    const subject = encodeURIComponent('Kontakt via din portfolio');
-    const body = encodeURIComponent('Min e-mail: ' + email + '\n\n');
-    window.location.href = contactForm.getAttribute('action') + '?subject=' + subject + '&body=' + body;
-  });
-}

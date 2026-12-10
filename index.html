@@ -10,7 +10,6 @@
   <meta property="og:title" content="Alberte Bak Scheel · Portfolio">
   <meta property="og:description" content="Alberte Bak Scheel læser til multimediedesigner på Zealand og arbejder med visuelt design, billeder og video.">
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -88,17 +87,27 @@
       <div class="portrait about-portrait"><img class="portrait-image" src="assets/images/web/forside-b5ab7.webp" width="850" height="1850" srcset="assets/images/web/forside-b5ab7-480.webp 480w, assets/images/web/forside-b5ab7.webp 850w" sizes="(max-width: 700px) 80vw, (max-width: 1000px) 490px, (max-width: 1440px) 51vw, 730px" loading="lazy" decoding="async" alt=""></div>
     </section>
     <section class="contact composition" id="kontakt" aria-labelledby="kontakt-titel" tabindex="-1">
-      <form class="contact-card" action="mailto:Alberte@scheel.dk" aria-labelledby="kontakt-titel">
-        <h2 id="kontakt-titel">Kontakt mig</h2>
-        <p>Indtast din e-mail for at åbne en kladde i dit mailprogram. Her kan du skrive din besked.</p>
-        <div class="contact-field">
-          <label for="email">Din e-mail</label>
-          <input id="email" name="email" type="email" autocomplete="email" required>
-        </div>
-        <button type="submit">Åbn mailkladde</button>
-      </form>
-      <p class="contact-alternative"><a href="mailto:Alberte@scheel.dk">Alberte@scheel.dk</a></p>
-      <img class="contact-social" src="assets/images/web/kontakt-4ce78.webp" width="90" height="90" alt="">
+      <div class="contact-card">
+        <h2 id="kontakt-titel">Skal vi arbejde sammen?</h2>
+        <p>Har du et projekt i tankerne eller en praktikmulighed? Jeg vil gerne høre fra dig.</p>
+        <a class="contact-cta" href="mailto:alberte@scheel.dk">Skriv til mig ↗</a>
+
+        <address class="contact-details">
+          <div>
+            <p class="contact-label">Mail</p>
+            <a href="mailto:alberte@scheel.dk">alberte@scheel.dk</a>
+          </div>
+          <div>
+            <p class="contact-label">Telefon</p>
+            <a href="tel:+4542402427">42 40 24 27</a>
+            <p>Du er også velkommen til at ringe</p>
+          </div>
+          <div>
+            <p class="contact-label">Instagram</p>
+            <a href="https://www.instagram.com/albertebakscheel/">@albertebakscheel</a>
+          </div>
+        </address>
+      </div>
     </section>
   </main>
 </body>
