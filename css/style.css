@@ -443,13 +443,22 @@ details p + p { padding-top: 0; }
   .paperclip { display: none; }
 
   .project-link {
-    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    grid-template-columns: 42% minmax(0, 1fr);
     gap: 10px;
     min-height: 104px;
     padding: 10px;
   }
 
-  .project-link .thumbnail { aspect-ratio: 1.65; object-fit: contain; }
+  .project-link .thumbnail {
+    aspect-ratio: 143 / 90;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  /* Hold telefonen og caféens logo synlige i mobilbeskæringen. */
+  .project-link[href$="veelabody.html"] .thumbnail { object-position: 85% center; }
+  .project-link[href$="segalls.html"] .thumbnail { object-position: 32% center; }
+
   .project-text { gap: 3px; padding-right: 0; font-size: 13px; overflow-wrap: anywhere; }
   .project-name { font-size: clamp(18px, 5vw, 28px); }
   .project-number { font-size: 12px; }
@@ -469,8 +478,54 @@ details p + p { padding-top: 0; }
 
 @media (max-width: 359px) {
   .project-link { grid-template-columns: 1fr; padding: 12px; }
-  .project-link .thumbnail { aspect-ratio: 431.52 / 148.56; }
   .case-segalls .case-media-lead { grid-template-columns: 1fr; }
+}
+
+/* Kun startpositionen animeres. Layoutet bestemmer slutpositionen. */
+@keyframes show-name {
+  from { transform: translateY(64px); clip-path: inset(-30% -10% 110%); }
+  to { transform: translateY(0); clip-path: inset(-30% -10% -30%); }
+}
+
+@keyframes enter {
+  from { opacity: 0; transform: translate(var(--start-x, 0), var(--start-y, 0)); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .portfolio-main {
+    --ease-out: cubic-bezier(.2, .75, .2, 1);
+    overflow-x: clip;
+  }
+
+  .hero h1 { animation: show-name .95s var(--ease-out) backwards; }
+  .hero-portrait {
+    --start-x: 80px;
+    animation: enter 1.15s var(--ease-out) .16s backwards;
+  }
+
+  .reveal { animation: enter .95s var(--ease-out) backwards; }
+  .project-folder.reveal { --start-y: 76px; }
+  .project-list li.reveal {
+    --start-y: 34px;
+    animation-duration: .75s;
+    animation-delay: .08s;
+  }
+  .project-list li.reveal:nth-child(2) { animation-delay: .22s; }
+  .project-list li.reveal:nth-child(3) { animation-delay: .36s; }
+  .about-text.reveal { --start-x: -56px; }
+  .about-portrait.reveal { --start-x: 72px; animation-delay: .12s; }
+  .contact-card.reveal { --start-y: 70px; animation-duration: 1.1s; }
+
+  .portfolio-main :is(.project-link, .contact-cta, .arrow) {
+    transition: transform .35s var(--ease-out), background-color .18s;
+  }
+
+  @media (hover: hover) {
+    .hero-cta:hover .arrow { transform: translateX(8px) scale(1.08); }
+    .project-link:hover { transform: translateY(-5px); }
+    .project-link:hover .arrow { transform: translate(4px, -4px); }
+    .contact-cta:hover { transform: translateY(-4px) scale(1.03); }
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
