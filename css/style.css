@@ -285,16 +285,14 @@ details p + p { padding-top: 0; }
 
 /* Understøttede browsere animerer til indholdets egen højde. */
 @media (prefers-reduced-motion: no-preference) {
-  @supports selector(details::details-content) and (interpolate-size: allow-keywords) {
-    details::details-content {
-      interpolate-size: allow-keywords;
-      block-size: 0;
-      overflow: clip;
-      transition: block-size 180ms ease, content-visibility 180ms allow-discrete;
-    }
-
-    details[open]::details-content { block-size: auto; }
+  details::details-content {
+    interpolate-size: allow-keywords;
+    block-size: 0;
+    overflow: clip;
+    transition: block-size 180ms ease, content-visibility 180ms allow-discrete;
   }
+
+  details[open]::details-content { block-size: auto; }
 }
 
 .phone {
